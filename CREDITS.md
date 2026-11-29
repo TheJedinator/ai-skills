@@ -3,3 +3,15 @@
 The skills listed below are copied from [mattpocock/skills](https://github.com/mattpocock/skills), MIT licence, © Matt Pocock. See `skills/LICENSE-mattpocock`. Copied at upstream commit d81f3a1 (v1.3). Update by diffing against upstream.
 
 code-review, codebase-design, diagnosing-bugs, domain-modeling, grill-me, grill-with-docs, grilling, implement, implement-spec, prototype, research, retro, setup-matt-pocock-skills, tdd, to-spec, to-tickets, wizard, writing-for-agents
+
+## anthropics/skills
+
+Copied from [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0, © Anthropic. See `skills/frontend-design/LICENSE.txt`. Copied whole, unedited; update by diffing against upstream.
+
+frontend-design
+
+## Leonxlnx/taste-skill
+
+Copied from [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT licence, © Leonxlnx. See `skills/LICENSE-taste-skill`. Copied whole, assets included, unedited; update by diffing against upstream. The skill folder is `taste-skill`; its `SKILL.md` declares the name `design-taste-frontend`. It needs Node 22+ and Chrome, Edge or Chromium for its gate and checker scripts.
+
+taste-skill (tasteskill 2.5.1)
