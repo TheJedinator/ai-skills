@@ -17,6 +17,13 @@ Mine:
 | stacked-prs | Creates, cascade-rebases, merges down and restructures stacked PR chains |
 | tidy-first | Separates structural (tidying) commits from behavioral commits |
 
+From [anthropics/skills](https://github.com/anthropics/skills) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), copied whole (see [CREDITS.md](CREDITS.md)):
+
+| Skill | What it does |
+|---|---|
+| frontend-design | Aesthetic direction, typography and layout choices for UI that must not read as templated |
+| taste-skill | Builds company websites at figma.com / x.ai level: layout rules, copy voice, real photographs, effects, plus a headless-browser gate that checks the build |
+
 From [mattpocock/skills](https://github.com/mattpocock/skills), copied so I can pick a subset and edit (see [CREDITS.md](CREDITS.md)):
 
 | Skill | What it does |
@@ -67,4 +74,4 @@ Add a skill: create `skills/<name>/SKILL.md`, add its path to `plugin.json`.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Copied skills keep their own licence in `skills/LICENSE-mattpocock`.
+MIT, see [LICENSE](LICENSE). Copied skills keep their own licence: `skills/LICENSE-mattpocock`, `skills/LICENSE-taste-skill`, `skills/frontend-design/LICENSE.txt`.
