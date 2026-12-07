@@ -6,9 +6,11 @@ code-review, codebase-design, diagnosing-bugs, domain-modeling, grill-me, grill-
 
 ## anthropics/skills
 
-Copied from [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0, © Anthropic. See `skills/frontend-design/LICENSE.txt`. Copied whole, unedited; update by diffing against upstream.
+Copied from [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0, © Anthropic. See `skills/frontend-design/LICENSE.txt` and `skills/skill-creator/LICENSE.txt`. Copied whole, unedited; update by diffing against upstream.
 
 frontend-design
+
+skill-creator (copied at upstream commit c82f95b)
 
 ## Leonxlnx/taste-skill
 

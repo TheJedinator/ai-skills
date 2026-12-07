@@ -42,6 +42,12 @@ From [mattpocock/skills](https://github.com/mattpocock/skills), copied so I can 
 | retro | Suggest environment improvements after a session |
 | wizard | Generate a bash wizard for steps only a human can do |
 
+From [anthropics/skills](https://github.com/anthropics/skills), copied with its Apache 2.0 licence (see [CREDITS.md](CREDITS.md)):
+
+| Skill | What it does |
+|---|---|
+| skill-creator | Creates and improves skills, runs evals, benchmarks triggering and output quality |
+
 ## Install
 
 Pick individual skills, any agent:
@@ -74,4 +80,4 @@ Add a skill: create `skills/<name>/SKILL.md`, add its path to `plugin.json`.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Copied skills keep their own licence: `skills/LICENSE-mattpocock`, `skills/LICENSE-taste-skill`, `skills/frontend-design/LICENSE.txt`.
+MIT, see [LICENSE](LICENSE). Copied skills keep their own licences: `skills/LICENSE-mattpocock`, `skills/LICENSE-taste-skill`, `skills/frontend-design/LICENSE.txt`, and `skills/skill-creator/LICENSE.txt`.
