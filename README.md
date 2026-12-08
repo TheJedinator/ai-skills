@@ -9,6 +9,7 @@ Mine:
 | Skill | What it does |
 |---|---|
 | babysit-pr-stack | Owns a chain of stacked PRs until every PR merges: merge order, restacking, reviews, CI |
+| courtroom | Runs opposing advocates and a neutral judge through openings, rebuttals and an evidence-backed ruling |
 | creating-pull-requests | Creates a GitHub PR with a `## Why` / `## What` body from the branch diff |
 | handoff | Summarizes the current session inline for another agent or person |
 | humanizer | Removes signs of AI writing from text, with voice samples to match my register |
