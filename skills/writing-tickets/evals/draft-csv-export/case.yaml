@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: draft-csv-export
+expected_outcome: |
+  A single concise, tracker-ready ticket for adding CSV export to the reports page. It has a problem-shaped title; why/context; end-to-end what-to-build; observable pass/fail acceptance criteria including edge cases; constraints that reuse DownloadButton and name relevant pointers (app/reports/page.tsx, lib/reports.ts); a verification command/check; an out-of-scope section; and marks any unknowns (such as column set or date filtering) as open questions rather than inventing them. No layer-by-layer plan and no pasted code.

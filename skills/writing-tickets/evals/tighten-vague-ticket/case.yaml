@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tighten-vague-ticket
+expected_outcome: |
+  The rewritten ticket drops the solution-in-disguise framing (or moves the decided Redis approach to constraints only if it is genuinely a decision, flagging it as an assumption/open question), fixes the vague "make faster" acceptance into measurable pass/fail criteria with a target or an open question, separates the bundled concerns (search caching/performance, loading indicator, query-builder refactor) instead of leaving them in one ticket, adds constraints/out-of-scope/verification, and does not invent metrics, files, or facts. Lists what was missing or ambiguous.
