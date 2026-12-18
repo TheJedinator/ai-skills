@@ -37,6 +37,7 @@
     "./skills/to-spec",
     "./skills/to-tickets",
     "./skills/wizard",
-    "./skills/writing-for-agents"
+    "./skills/writing-for-agents",
+    "./skills/writing-tickets"
   ]
 }

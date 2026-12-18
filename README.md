@@ -17,6 +17,7 @@ Mine:
 | obsidian-cli | Drives Obsidian from the terminal via the `obsidian` CLI |
 | stacked-prs | Builds and restructures a PR stack with `gh stack` while the work is in progress; `babysit-pr-stack` lands it |
 | tidy-first | Separates structural (tidying) commits from behavioral commits |
+| writing-tickets | Writes and reviews right-sized, testable, agent-ready tickets |
 
 From [anthropics/skills](https://github.com/anthropics/skills) and [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), copied whole (see [CREDITS.md](CREDITS.md)):
 

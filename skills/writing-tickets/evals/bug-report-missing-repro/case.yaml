@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: bug-report-missing-repro
+expected_outcome: |
+  A bug ticket that uses only the known facts (intermittent checkout failure, iOS app, version ~4.2, failed twice then succeeded) without inventing steps, error messages, or root cause. It clearly flags the missing reproduction steps, exact version, error/logs, and whether the payment was charged as open questions or required follow-up, states an observable expected vs actual, and defines what a fix must satisfy (e.g. successful charge completes checkout, no duplicate charge on retry) plus verification evidence to collect.
