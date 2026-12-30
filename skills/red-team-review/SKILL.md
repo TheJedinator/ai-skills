@@ -9,7 +9,7 @@ A second agent tries to break the change before a human sees it. It runs in a fr
 
 ## Skip when
 
-- The change is one line, a comment, or copy.
+- The change is one line.
 - It is a strict refactor: no behaviour change, no new code.
 - The repo is solo work (dotfiles, ai-skills, herdr-mods) unless the user asks.
 
@@ -17,7 +17,7 @@ Otherwise run it before `git push` in a project repo, and before saying a ticket
 
 ## 1. Fix the scope
 
-- Default range: commits ahead of the default branch plus uncommitted changes. Get the base with `git merge-base origin/HEAD HEAD`, diff against it, and list untracked files with `git status`. If the user names a commit, branch, or PR, use that instead.
+- Default range: commits ahead of the default branch plus uncommitted changes. Run `git fetch`, get the base with `git merge-base origin/HEAD HEAD` (if `origin/HEAD` is missing, run `git remote set-head origin -a` or use `origin/main`), diff against it, and list untracked files with `git status`. If the user names a commit, branch, or PR, use that instead.
 - Write down the intent in two or three sentences: the ticket or user request, plus decisions the user made that the diff does not show. The reviewer needs this to tell a deliberate choice from a mistake.
 - If the diff is empty, stop.
 
@@ -33,7 +33,7 @@ Dispatch by what the harness offers:
 
 - Model-selectable subagent (for example the Yukon `subagent` tool with its `model` field): use it with the model from step 2.
 - Herdr (`$HC_TERMINAL_ID` is set): read the `herdr` skill and start a worker on the model from step 2. Leave the user's window focus alone.
-- Otherwise start a headless session with an explicit model and the brief as the prompt, for example `opencode run -m <provider/model> "<brief>"` or `claude -p --model <model> "<brief>"`.
+- Otherwise start a headless session with an explicit model and a short prompt that points at the brief, for example `opencode run -m <provider/model> "Read <skill-path>/reviewer.md and follow it. Repo: <repo>. Scope: <range>. Intent: <intent>."` or the same prompt with `claude -p --model <model>`. Do not paste the brief into a double-quoted shell argument; it contains backticks and quotes. Point at the file or use a quoted heredoc.
 
 Tell the user which model and session ran the review.
 
