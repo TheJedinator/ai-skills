@@ -12,6 +12,10 @@ frontend-design
 
 skill-creator (copied at upstream commit c82f95b)
 
+## Borrowed
+
+red-team-review combines the review procedure and output format from [ponytail](https://github.com/DietrichGebert/ponytail) (MIT, © DietrichGebert, `ponytail-review`) with review lenses from Anthropic's [pr-review-toolkit](https://github.com/anthropics/claude-plugins-official) (Apache-2.0, © Anthropic: code-reviewer, silent-failure-hunter, pr-test-analyzer, type-design-analyzer, comment-analyzer). Rewritten as one brief, not copied.
+
 ## Leonxlnx/taste-skill
 
 Copied from [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT licence, © Leonxlnx. See `skills/LICENSE-taste-skill`. Copied whole, assets included, unedited; update by diffing against upstream. The skill folder is `taste-skill`; its `SKILL.md` declares the name `design-taste-frontend`. It needs Node 22+ and Chrome, Edge or Chromium for its gate and checker scripts.

@@ -15,6 +15,7 @@ Mine:
 | humanizer | Removes signs of AI writing from text, with voice samples to match my register |
 | linear-issues | Queries and creates Linear issues, sprints, triage and team workload via GraphQL |
 | obsidian-cli | Drives Obsidian from the terminal via the `obsidian` CLI |
+| red-team-review | Adversarial pre-push review by a fresh agent on a different model; reports findings, changes no code |
 | stacked-prs | Builds and restructures a PR stack with `gh stack` while the work is in progress; `babysit-pr-stack` lands it |
 | tidy-first | Separates structural (tidying) commits from behavioral commits |
 | system-design | Takes a system design from requirements or a stale draft to a reviewed document and buildable tickets |
