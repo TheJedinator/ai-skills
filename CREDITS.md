@@ -14,7 +14,7 @@ skill-creator (copied at upstream commit c82f95b)
 
 ## Borrowed
 
-red-team-review combines the review procedure and output format from [ponytail](https://github.com/DietrichGebert/ponytail) (MIT, © DietrichGebert, `ponytail-review`) with review lenses from Anthropic's [pr-review-toolkit](https://github.com/anthropics/claude-plugins-official) (Apache-2.0, © Anthropic: code-reviewer, silent-failure-hunter, pr-test-analyzer, type-design-analyzer, comment-analyzer). Rewritten as one brief, not copied.
+red-team-review adapts [ponytail-review](https://github.com/DietrichGebert/ponytail) (MIT, © DietrichGebert), with parts copied verbatim. See `skills/LICENSE-ponytail`. It adds review lenses adapted from Anthropic's [pr-review-toolkit](https://github.com/anthropics/claude-plugins-official) (Apache-2.0, © Anthropic: code-reviewer, silent-failure-hunter, pr-test-analyzer, type-design-analyzer, comment-analyzer).
 
 ## Leonxlnx/taste-skill
 

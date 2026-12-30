@@ -84,4 +84,4 @@ Add a skill: create `skills/<name>/SKILL.md`, add its path to `plugin.json`.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Copied skills keep their own licences: `skills/LICENSE-mattpocock`, `skills/LICENSE-taste-skill`, `skills/frontend-design/LICENSE.txt`, and `skills/skill-creator/LICENSE.txt`.
+MIT, see [LICENSE](LICENSE). Copied skills keep their own licences: `skills/LICENSE-mattpocock`, `skills/LICENSE-taste-skill`, `skills/LICENSE-ponytail`, `skills/frontend-design/LICENSE.txt`, and `skills/skill-creator/LICENSE.txt`.
